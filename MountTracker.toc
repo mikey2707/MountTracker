@@ -1,0 +1,10 @@
+## Interface: 120000
+## Title: MountTracker
+## Notes: Tracks mount distance traveled, ride count, and per-mount statistics with a ride log.
+## Author: Mikey
+## Version: 1.0.0
+## SavedVariables: MountTrackerDB
+## IconTexture: Interface\Icons\Ability_Mount_RidingHorse
+
+MountTracker.lua
+MountTrackerUI.lua
